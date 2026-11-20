@@ -27,6 +27,10 @@ External documentation:
 -   [Unreal Engine 5](https://www.unrealengine.com/en-US/unreal-engine-5)
 -   Visual Studio (for development only)
 
+### Unofficial Linux port
+
+A community-maintained [Linux port by JamesClayPatton](https://github.com/JamesClayPatton/cityengine_for_unreal/tree/feature/linux-support) is available. This port is not officially supported by Esri; please direct Linux-specific questions and issues to the fork.
+
 ## Issues
 
 Find a bug or want to request a new feature? Please let us know by submitting an issue.
